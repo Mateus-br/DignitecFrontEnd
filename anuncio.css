@@ -1,0 +1,16 @@
+.legenda {
+    text-align: center;
+    font-size: 1.5em;
+}
+
+.inputBox input {
+    display: block;
+    align-items: center;
+    width: 50%;
+    padding: 5px 20px;
+    margin-bottom: 20px;
+}
+
+.categoria-form {
+    padding: 5px 20px;
+}
